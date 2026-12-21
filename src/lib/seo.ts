@@ -61,7 +61,7 @@ export function generateOgMetadata({
     url: `${seoConfig.siteUrl}${cleanPath === "/" ? "" : cleanPath}`,
     images: images ?? [
       {
-        url: `${seoConfig.siteUrl}/images/hero-feast.svg`,
+        url: `${seoConfig.siteUrl}/images/hero-feast.webp`,
         width: 1200,
         height: 630,
         alt: title,
@@ -86,7 +86,7 @@ export function generateTwitterMetadata({
     card: "summary_large_image",
     title,
     description,
-    images: images ?? [`${seoConfig.siteUrl}/images/hero-feast.svg`],
+    images: images ?? [`${seoConfig.siteUrl}/images/hero-feast.webp`],
   };
 }
 

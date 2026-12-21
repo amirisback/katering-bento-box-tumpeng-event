@@ -134,7 +134,7 @@ export default async function HomePage() {
             <div className="relative overflow-hidden rounded-3xl border border-border bg-card p-2 shadow-xl shadow-amber-950/10">
               <div className="relative aspect-[4/3] w-full overflow-hidden rounded-2xl bg-surface-warm">
                 <Image
-                  src="/images/hero-feast.svg"
+                  src="/images/hero-feast.webp"
                   alt="Ilustrasi sajian Tumpeng Event dan Bento Box Dapur Tumpeng Sari"
                   fill
                   priority

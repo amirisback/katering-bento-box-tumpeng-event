@@ -23,7 +23,7 @@
       "description": "Sekat rapi siap santap untuk rapat kantor, seminar, dan bekal sekolah.",
       "leadTimeLabel": "H-2",
       "minMoq": 20,
-      "image": "/images/bento-nusantara.svg"
+      "image": "/images/bento-nusantara.webp"
     },
     {
       "id": "nasi-kotak",
@@ -32,7 +32,7 @@
       "description": "Porsi kenyang dengan lauk tradisional lengkap dalam kemasan kraft higienis.",
       "leadTimeLabel": "H-2",
       "minMoq": 25,
-      "image": "/images/nasi-kotak-kenduri.svg"
+      "image": "/images/nasi-kotak-kenduri.webp"
     },
     {
       "id": "tumpeng-mini",
@@ -41,7 +41,7 @@
       "description": "Kerucut nasi kuning atau pandan personal dengan mika dome bening elegan.",
       "leadTimeLabel": "H-3",
       "minMoq": 15,
-      "image": "/images/tumpeng-mini-kuning.svg"
+      "image": "/images/tumpeng-mini-kuning.webp"
     },
     {
       "id": "tumpeng-besar",
@@ -50,7 +50,7 @@
       "description": "Tampah hias daun pisang untuk syukuran kantor, peresmian, dan ulang tahun.",
       "leadTimeLabel": "H-3",
       "minMoq": 1,
-      "image": "/images/tumpeng-besar-sari.svg"
+      "image": "/images/tumpeng-besar-sari.webp"
     },
     {
       "id": "snack-box",
@@ -59,7 +59,7 @@
       "description": "Kue pasar gurih & manis plus air mineral untuk coffee break dan pengajian.",
       "leadTimeLabel": "H-2",
       "minMoq": 25,
-      "image": "/images/snack-box-rapat.svg"
+      "image": "/images/snack-box-rapat.webp"
     }
   ],
   "packages": [
@@ -90,8 +90,8 @@
         "Sambal & kerupuk udang terpisah"
       ],
       "images": [
-        "/images/bento-nusantara.svg",
-        "/images/packaging-detail.svg"
+        "/images/bento-nusantara.webp",
+        "/images/packaging-detail.webp"
       ],
       "riceOptions": [
         { "id": "nasi-kuning", "label": "Nasi Kuning Kunyit", "extraPrice": 0 },
@@ -141,8 +141,8 @@
         "Saus sambal sachet & sendok kayu"
       ],
       "images": [
-        "/images/bento-teriyaki.svg",
-        "/images/packaging-detail.svg"
+        "/images/bento-teriyaki.webp",
+        "/images/packaging-detail.webp"
       ],
       "riceOptions": [
         { "id": "nasi-jepang", "label": "Nasi Putih Pulen", "extraPrice": 0 },
@@ -189,8 +189,8 @@
         "Puding cokelat susu mini"
       ],
       "images": [
-        "/images/bento-anak.svg",
-        "/images/packaging-detail.svg"
+        "/images/bento-anak.webp",
+        "/images/packaging-detail.webp"
       ],
       "riceOptions": [
         { "id": "nasi-kuning-soft", "label": "Nasi Kuning Lembut", "extraPrice": 0 },
@@ -237,8 +237,8 @@
         "Sambal terasi pisah & kerupuk"
       ],
       "images": [
-        "/images/nasi-kotak-kenduri.svg",
-        "/images/packaging-detail.svg"
+        "/images/nasi-kotak-kenduri.webp",
+        "/images/packaging-detail.webp"
       ],
       "riceOptions": [
         { "id": "nasi-putih", "label": "Nasi Putih Pulen", "extraPrice": 0 },
@@ -286,8 +286,8 @@
         "Buah potong segar & sambal hijau pisah"
       ],
       "images": [
-        "/images/nasi-kotak-liwet.svg",
-        "/images/packaging-detail.svg"
+        "/images/nasi-kotak-liwet.webp",
+        "/images/packaging-detail.webp"
       ],
       "riceOptions": [
         { "id": "nasi-merah", "label": "Nasi Merah Pulen", "extraPrice": 2000 },
@@ -334,8 +334,8 @@
         "Urap sayur & kartu ucapan gratis"
       ],
       "images": [
-        "/images/tumpeng-mini-kuning.svg",
-        "/images/packaging-detail.svg"
+        "/images/tumpeng-mini-kuning.webp",
+        "/images/packaging-detail.webp"
       ],
       "riceOptions": [
         { "id": "nasi-kuning", "label": "Nasi Kuning Kunyit Asli", "extraPrice": 0 },
@@ -382,8 +382,8 @@
         "Mika dome pita emas + kartu ucapan"
       ],
       "images": [
-        "/images/tumpeng-mini-pandan.svg",
-        "/images/packaging-detail.svg"
+        "/images/tumpeng-mini-pandan.webp",
+        "/images/packaging-detail.webp"
       ],
       "riceOptions": [
         { "id": "nasi-pandan", "label": "Nasi Pandan Suji Alami", "extraPrice": 0 },
@@ -430,8 +430,8 @@
         "Hiasan daun pisang + pisau potong pita & piring kertas"
       ],
       "images": [
-        "/images/tumpeng-besar-sari.svg",
-        "/images/packaging-detail.svg"
+        "/images/tumpeng-besar-sari.webp",
+        "/images/packaging-detail.webp"
       ],
       "riceOptions": [
         { "id": "nasi-kuning", "label": "Nasi Kuning Klasik", "extraPrice": 0 },
@@ -478,8 +478,8 @@
         "Urap sayur, kering tempe kacang, garnis bunga & topper"
       ],
       "images": [
-        "/images/tumpeng-event-royal.svg",
-        "/images/packaging-detail.svg"
+        "/images/tumpeng-event-royal.webp",
+        "/images/packaging-detail.webp"
       ],
       "riceOptions": [
         { "id": "duowarna", "label": "Nasi Kuning & Uduk Dua Warna", "extraPrice": 0 },
@@ -524,8 +524,8 @@
         "Air mineral gelas 220 ml & tisu higienis"
       ],
       "images": [
-        "/images/snack-box-rapat.svg",
-        "/images/packaging-detail.svg"
+        "/images/snack-box-rapat.webp",
+        "/images/packaging-detail.webp"
       ],
       "riceOptions": [
         { "id": "snack-mix-a", "label": "Mix A: Risol + Lemper + Sus Vla", "extraPrice": 0 },
@@ -569,8 +569,8 @@
         "Teh kotak / air botol 330 ml"
       ],
       "images": [
-        "/images/snack-box-arisan.svg",
-        "/images/packaging-detail.svg"
+        "/images/snack-box-arisan.webp",
+        "/images/packaging-detail.webp"
       ],
       "riceOptions": [
         { "id": "arisan-klasik", "label": "Klasik: Pastel + Croissant + Lumpur + Klepon", "extraPrice": 0 },

@@ -100,7 +100,7 @@ export function PackageDetailClient({
           <div className="overflow-hidden rounded-3xl border border-border bg-card p-2 shadow-xs">
             <div className="relative aspect-[4/3] w-full overflow-hidden rounded-2xl bg-surface-warm">
               <Image
-                src={pkg.images[activeImage] ?? pkg.images[0] ?? "/images/bento-nusantara.svg"}
+                src={pkg.images[activeImage] ?? pkg.images[0] ?? "/images/bento-nusantara.webp"}
                 alt={`${pkg.name} — foto ${activeImage + 1}`}
                 fill
                 priority

@@ -36,7 +36,7 @@ export function MenuPackageCard({ pkg, categoryName }: MenuPackageCardProps) {
         className="relative block aspect-[4/3] w-full overflow-hidden bg-surface-warm"
       >
         <Image
-          src={pkg.images[0] ?? "/images/bento-nusantara.svg"}
+          src={pkg.images[0] ?? "/images/bento-nusantara.webp"}
           alt={pkg.name}
           fill
           sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
