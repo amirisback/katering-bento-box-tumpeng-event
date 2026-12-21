@@ -1,6 +1,6 @@
 {
   "common": {
-    "appName": "Amir App",
+    "appName": "Dapur Tumpeng Sari",
     "loading": "Memuat...",
     "error": "Terjadi kesalahan",
     "retry": "Coba Lagi",
@@ -19,9 +19,10 @@
   },
   "nav": {
     "home": "Beranda",
-    "about": "Tentang",
-    "contact": "Kontak",
+    "about": "Cara Order",
+    "contact": "WhatsApp",
     "menu": "Menu",
+    "calculator": "Kalkulator Tamu",
     "language": "Bahasa"
   },
   "theme": {
@@ -31,40 +32,41 @@
     "system": "Sistem"
   },
   "home": {
-    "title": "Selamat Datang",
-    "subtitle": "Untuk memulai, edit file page.tsx.",
-    "description": "Mencari titik awal atau instruksi lebih lanjut? Kunjungi",
-    "templates": "Template",
-    "learning": "Pusat Belajar",
-    "deployNow": "Deploy Sekarang",
-    "documentation": "Dokumentasi"
+    "statusBadge": "Dapur Buka • Sisa kuota besok 180 pax",
+    "title": "Bento Box & Tumpeng Event Hangat dari Dapur Nusantara",
+    "subtitle": "Katering harian kantor, seminar, sekolah, dan syukuran keluarga.",
+    "description": "Pilih paket per pax, atur lauk serta catatan alergi tamu, hitung estimasi biaya, lalu kirim ringkasan pesanan langsung ke WhatsApp admin tanpa ribet checkout otomatis.",
+    "templates": "Lihat Katalog Menu",
+    "learning": "Hitung Total Tamu",
+    "deployNow": "Pesan via WhatsApp",
+    "documentation": "Cara Order & Jadwal"
   },
   "metadata": {
-    "title": "Amir App",
-    "description": "Amir App — Aplikasi Web Progressive"
+    "title": "Dapur Tumpeng Sari — Katering Bento Box & Tumpeng Event",
+    "description": "Katalog digital Dapur Tumpeng Sari: paket Bento Box, Nasi Kotak, Tumpeng Mini, Tumpeng Besar Event, dan Snack Box halal lengkap dengan info alergen, MOQ, lead time, dan kalkulator tamu."
   },
   "error": {
     "notFound": "Halaman tidak ditemukan",
-    "notFoundDescription": "Maaf, halaman yang Anda cari tidak ada.",
+    "notFoundDescription": "Maaf, paket menu atau halaman yang Anda cari tidak tersedia.",
     "serverError": "Kesalahan Server",
-    "serverErrorDescription": "Terjadi kesalahan pada server. Silakan coba lagi nanti.",
+    "serverErrorDescription": "Terjadi kesalahan pada server. Silakan coba lagi beberapa saat lagi.",
     "goHome": "Kembali ke Beranda"
   },
   "footer": {
-    "copyright": "© {year} Amir App. Semua hak dilindungi.",
-    "madeWith": "Dibuat dengan"
+    "copyright": "© {year} Dapur Tumpeng Sari. Semua hak dilindungi.",
+    "madeWith": "Dimasak segar setiap pagi di Jakarta Selatan"
   },
   "demo": {
     "title": "Enkripsi & Penyamaran ID",
     "subtitle": "Keamanan tingkat tinggi & URL yang bersih untuk Next.js",
     "intro": "Halaman ini menunjukkan implementasi dari dua teknik pengamanan ID yang telah diintegrasikan ke dalam template ini.",
     "obfuscationTitle": "1. Penyamaran ID (Sqids)",
-    "obfuscationDesc": "Mengubah ID integer berurutan (misal dari database) menjadi string acak pendek dan ramah URL. Cocok untuk menyembunyikan ID agar tidak ditebak.",
+    "obfuscationDesc": "Mengubah ID integer berurutan menjadi string acak pendek dan ramah URL.",
     "obfuscationPlaceholder": "Masukkan ID angka positif (misal: 12345)",
     "obfuscateButton": "Samarkan ID",
     "deobfuscateButton": "Kembalikan ID",
     "encryptionTitle": "2. Enkripsi Kriptografis (AES-256-GCM)",
-    "encryptionDesc": "Enkripsi tingkat tinggi yang aman, terautentikasi (AES-GCM), dan anti-manipulasi. Hanya berjalan di sisi server (Server Component / Action).",
+    "encryptionDesc": "Enkripsi tingkat tinggi yang aman dan terautentikasi di sisi server.",
     "encryptionPlaceholder": "Masukkan teks atau UUID sensitif",
     "encryptButton": "Enkripsi Teks",
     "decryptButton": "Dekripsi Teks",

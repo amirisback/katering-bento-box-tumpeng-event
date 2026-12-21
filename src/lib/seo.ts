@@ -8,7 +8,8 @@ import { i18n } from "@/i18n/config";
 // Base URL for the site — update in .env for production (trailing slashes stripped)
 const rawSiteUrl = process.env.NEXT_PUBLIC_APP_URL || "http://localhost:3000";
 const SITE_URL = rawSiteUrl.replace(/\/+$/, "");
-const SITE_NAME = process.env.NEXT_PUBLIC_APP_NAME || "Amir App";
+const SITE_NAME =
+  process.env.NEXT_PUBLIC_APP_NAME || "Dapur Tumpeng Sari";
 
 export const seoConfig = {
   siteUrl: SITE_URL,
@@ -60,7 +61,7 @@ export function generateOgMetadata({
     url: `${seoConfig.siteUrl}${cleanPath === "/" ? "" : cleanPath}`,
     images: images ?? [
       {
-        url: `${seoConfig.siteUrl}/og-image.png`,
+        url: `${seoConfig.siteUrl}/images/hero-feast.svg`,
         width: 1200,
         height: 630,
         alt: title,
@@ -85,7 +86,7 @@ export function generateTwitterMetadata({
     card: "summary_large_image",
     title,
     description,
-    images: images ?? [`${seoConfig.siteUrl}/og-image.png`],
+    images: images ?? [`${seoConfig.siteUrl}/images/hero-feast.svg`],
   };
 }
 
@@ -103,7 +104,7 @@ export function generateWebsiteJsonLd(locale: Locale): Record<string, unknown> {
       "@type": "SearchAction",
       target: {
         "@type": "EntryPoint",
-        urlTemplate: `${seoConfig.siteUrl}/search?q={search_term_string}`,
+        urlTemplate: `${seoConfig.siteUrl}/menu?q={search_term_string}`,
       },
       "query-input": "required name=search_term_string",
     },
@@ -111,7 +112,7 @@ export function generateWebsiteJsonLd(locale: Locale): Record<string, unknown> {
 }
 
 /**
- * Generate JSON-LD structured data for an Organization
+ * Generate JSON-LD structured data for an Organization / Catering service
  */
 export function generateOrganizationJsonLd(): Record<string, unknown> {
   return {
@@ -120,6 +121,8 @@ export function generateOrganizationJsonLd(): Record<string, unknown> {
     name: seoConfig.siteName,
     url: seoConfig.siteUrl,
     logo: `${seoConfig.siteUrl}/icon-512x512.svg`,
+    description:
+      "Katering bento box, nasi kotak kenduri, tumpeng mini, tumpeng besar event, dan snack box halal untuk kantor, seminar, sekolah, serta syukuran keluarga.",
   };
 }
 

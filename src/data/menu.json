@@ -1,0 +1,659 @@
+{
+  "brand": {
+    "name": "Dapur Tumpeng Sari",
+    "shortName": "Tumpeng Sari",
+    "tagline": "Katering Bento Box & Tumpeng Event",
+    "whatsappNumber": "6281288904567",
+    "whatsappDisplay": "0812-8890-4567",
+    "email": "halo@dapurtumpengsari.id",
+    "address": "Jl. Kemang Timur Raya No. 28, Mampang Prapatan, Jakarta Selatan 12730",
+    "hours": "Setiap hari 06.00 – 20.00 WIB",
+    "adminHours": "Respon WhatsApp 07.00 – 21.00 WIB",
+    "dailyQuotaPax": 450,
+    "remainingQuotaTomorrow": 180,
+    "dpPercent": 50,
+    "dpRule": "DP 50% untuk mengunci jadwal produksi & armada setelah menu disepakati via WhatsApp. Pelunasan H-1 sebelum pengiriman.",
+    "halalNote": "100% bahan bersertifikat Halal MUI, tanpa mirin, angciu, atau MSG berlebih."
+  },
+  "categories": [
+    {
+      "id": "bento-box",
+      "name": "Bento Box",
+      "shortName": "Bento",
+      "description": "Sekat rapi siap santap untuk rapat kantor, seminar, dan bekal sekolah.",
+      "leadTimeLabel": "H-2",
+      "minMoq": 20,
+      "image": "/images/bento-nusantara.svg"
+    },
+    {
+      "id": "nasi-kotak",
+      "name": "Nasi Kotak",
+      "shortName": "Nasi Kotak",
+      "description": "Porsi kenyang dengan lauk tradisional lengkap dalam kemasan kraft higienis.",
+      "leadTimeLabel": "H-2",
+      "minMoq": 25,
+      "image": "/images/nasi-kotak-kenduri.svg"
+    },
+    {
+      "id": "tumpeng-mini",
+      "name": "Tumpeng Mini",
+      "shortName": "Tumpeng Mini",
+      "description": "Kerucut nasi kuning atau pandan personal dengan mika dome bening elegan.",
+      "leadTimeLabel": "H-3",
+      "minMoq": 15,
+      "image": "/images/tumpeng-mini-kuning.svg"
+    },
+    {
+      "id": "tumpeng-besar",
+      "name": "Tumpeng Besar / Event",
+      "shortName": "Tumpeng Event",
+      "description": "Tampah hias daun pisang untuk syukuran kantor, peresmian, dan ulang tahun.",
+      "leadTimeLabel": "H-3",
+      "minMoq": 1,
+      "image": "/images/tumpeng-besar-sari.svg"
+    },
+    {
+      "id": "snack-box",
+      "name": "Snack Box",
+      "shortName": "Snack Box",
+      "description": "Kue pasar gurih & manis plus air mineral untuk coffee break dan pengajian.",
+      "leadTimeLabel": "H-2",
+      "minMoq": 25,
+      "image": "/images/snack-box-rapat.svg"
+    }
+  ],
+  "packages": [
+    {
+      "id": "pkg-bento-nusantara",
+      "slug": "bento-nusantara-saffron",
+      "name": "Bento Nusantara Saffron",
+      "categoryId": "bento-box",
+      "tagline": "Favorit rapat direksi & seminar kampus",
+      "description": "Kombinasi nasi kuning kunyit segar atau nasi putih pandan wangi dengan ayam bakar kecap rempah, telur balado lembut, perkedel kentang, dan lalapan segar dalam tray 5 sekat anti tumpah.",
+      "pricePerPax": 38000,
+      "originalPricePerPax": 43000,
+      "unitLabel": "pax",
+      "servingNote": "1 kotak = 1 porsi dewasa (420 gram)",
+      "moq": 20,
+      "leadTimeDays": 2,
+      "leadTimeLabel": "H-2",
+      "isBestSeller": true,
+      "badge": "Best Seller",
+      "dietLabels": ["Halal", "Tidak Pedas"],
+      "allergens": ["telur", "gluten"],
+      "contents": [
+        "Nasi kuning rempah / putih pandan",
+        "Ayam bakar madu kecap tanpa tulang",
+        "Perkedel kentang seledri",
+        "Telur balado atau dadar rawis",
+        "Urap / tumis buncis wortel",
+        "Sambal & kerupuk udang terpisah"
+      ],
+      "images": [
+        "/images/bento-nusantara.svg",
+        "/images/packaging-detail.svg"
+      ],
+      "riceOptions": [
+        { "id": "nasi-kuning", "label": "Nasi Kuning Kunyit", "extraPrice": 0 },
+        { "id": "nasi-putih", "label": "Nasi Putih Pandan", "extraPrice": 0 },
+        { "id": "nasi-liwet", "label": "Nasi Liwet Teri Medan", "extraPrice": 3000 }
+      ],
+      "proteinOptions": [
+        { "id": "ayam-bakar", "label": "Ayam Bakar Madu Rempah", "extraPrice": 0 },
+        { "id": "ayam-teriyaki", "label": "Ayam Teriyaki Wijen", "extraPrice": 2000 },
+        { "id": "empalkemiri", "label": "Empal Suwir Manis", "extraPrice": 8000 }
+      ],
+      "spiceOptions": [
+        { "id": "tidak-pedas", "label": "Tidak Pedas (Sambal Pisah)" },
+        { "id": "sedang", "label": "Pedas Sedang" },
+        { "id": "pedas", "label": "Pedas Mantap" }
+      ],
+      "packagingOptions": [
+        { "id": "bento-kraft", "label": "Bento Tray Kraft Eco 5 Sekat", "extraPrice": 0 },
+        { "id": "bento-premium", "label": "Hardbox Hitam + Pita & Kartu", "extraPrice": 6000 }
+      ],
+      "eventTags": ["Seminar", "Rapat Kantor", "Workshop"]
+    },
+    {
+      "id": "pkg-bento-teriyaki",
+      "slug": "bento-chicken-teriyaki",
+      "name": "Bento Chicken Teriyaki",
+      "categoryId": "bento-box",
+      "tagline": "Gaya Jepang halal, rapi & cepat dibagikan",
+      "description": "Irisan dada ayam marinasi saus teriyaki homemade bebas mirin, didampingi ebi furai renyah atau egg roll, salad kol wijen sangrai, dan nasi pulen hangat.",
+      "pricePerPax": 42000,
+      "originalPricePerPax": 46000,
+      "unitLabel": "pax",
+      "servingNote": "1 kotak = 1 porsi dewasa (440 gram)",
+      "moq": 20,
+      "leadTimeDays": 2,
+      "leadTimeLabel": "H-2",
+      "isBestSeller": true,
+      "badge": "Hemat 9%",
+      "dietLabels": ["Halal", "Tidak Pedas", "Ramah Anak"],
+      "allergens": ["seafood", "telur", "gluten"],
+      "contents": [
+        "Nasi putih Jepang pulen",
+        "Chicken teriyaki wijen sangrai",
+        "Egg roll ayam / ebi furai",
+        "Salad kol & wortel saus mayo wijen",
+        "Edamame kukus garam laut",
+        "Saus sambal sachet & sendok kayu"
+      ],
+      "images": [
+        "/images/bento-teriyaki.svg",
+        "/images/packaging-detail.svg"
+      ],
+      "riceOptions": [
+        { "id": "nasi-jepang", "label": "Nasi Putih Pulen", "extraPrice": 0 },
+        { "id": "nasi-mentega", "label": "Butter Rice Jagung", "extraPrice": 3500 }
+      ],
+      "proteinOptions": [
+        { "id": "teriyaki-eggroll", "label": "Teriyaki + Egg Roll Ayam", "extraPrice": 0 },
+        { "id": "teriyaki-ebi", "label": "Teriyaki + Ebi Furai", "extraPrice": 4000 },
+        { "id": "beef-yakiniku", "label": "Beef Yakiniku + Egg Roll", "extraPrice": 11000 }
+      ],
+      "spiceOptions": [
+        { "id": "tidak-pedas", "label": "Tidak Pedas" },
+        { "id": "sedang", "label": "Saus Pedas Terpisah" }
+      ],
+      "packagingOptions": [
+        { "id": "bento-hitam", "label": "Bento Tray Hitam Food Grade", "extraPrice": 0 },
+        { "id": "bento-sleeve", "label": "Tray + Custom Sticker Logo", "extraPrice": 2500 }
+      ],
+      "eventTags": ["Kantor", "Gathering", "Workshop"]
+    },
+    {
+      "id": "pkg-bento-anak",
+      "slug": "bento-ceria-ramah-anak",
+      "name": "Bento Ceria Ramah Anak",
+      "categoryId": "bento-box",
+      "tagline": "Porsi pas tanpa pedas & tanpa kacang untuk sekolah",
+      "description": "Dirancang khusus untuk ulang tahun anak, field trip sekolah, dan acara keluarga. Semua bumbu lembut, bebas MSG berlebih, serta bebas kacang tanah sehingga aman untuk alergi umum di sekolah.",
+      "pricePerPax": 32000,
+      "unitLabel": "pax",
+      "servingNote": "1 kotak = 1 porsi anak (310 gram)",
+      "moq": 20,
+      "leadTimeDays": 2,
+      "leadTimeLabel": "H-2",
+      "isBestSeller": false,
+      "badge": "Ramah Anak",
+      "dietLabels": ["Halal", "Tidak Pedas", "Ramah Anak"],
+      "allergens": ["telur", "susu", "gluten"],
+      "contents": [
+        "Nasi kuning bentuk karakter ringan / putih pulen",
+        "Chicken katsu gurih renyah",
+        "Tamagoyaki (telur gulung lembut)",
+        "Brokoli, wortel & jagung manis kukus",
+        "Saus tomat terpisah",
+        "Puding cokelat susu mini"
+      ],
+      "images": [
+        "/images/bento-anak.svg",
+        "/images/packaging-detail.svg"
+      ],
+      "riceOptions": [
+        { "id": "nasi-kuning-soft", "label": "Nasi Kuning Lembut", "extraPrice": 0 },
+        { "id": "nasi-putih-soft", "label": "Nasi Putih Pulen", "extraPrice": 0 }
+      ],
+      "proteinOptions": [
+        { "id": "chicken-katsu", "label": "Chicken Katsu Renyah", "extraPrice": 0 },
+        { "id": "nugget-homemade", "label": "Nugget Ayam Sayur Homemade", "extraPrice": 0 },
+        { "id": "karage-madu", "label": "Karaage Madu Lembut", "extraPrice": 2500 }
+      ],
+      "spiceOptions": [
+        { "id": "tidak-pedas", "label": "100% Tidak Pedas" }
+      ],
+      "packagingOptions": [
+        { "id": "bento-pastel", "label": "Box Karakter Kraft + Sendok", "extraPrice": 0 },
+        { "id": "bento-tag", "label": "Box + Tag Nama Anak Custom", "extraPrice": 3000 }
+      ],
+      "eventTags": ["Sekolah", "Ulang Tahun", "Keluarga"]
+    },
+    {
+      "id": "pkg-nasi-kotak-kenduri",
+      "slug": "nasi-kotak-kenduri-komplit",
+      "name": "Nasi Kotak Kenduri Komplit",
+      "categoryId": "nasi-kotak",
+      "tagline": "Porsi jumbo pengajian, syukuran & makan siang proyek",
+      "description": "Pilihan ekonomis paling laris dengan cita rasa masakan rumah Jawa. Lauk dikemas dengan sekat kertas tahan minyak sehingga nasi tetap pulen hingga 4 jam setelah dikirim.",
+      "pricePerPax": 34000,
+      "originalPricePerPax": 38000,
+      "unitLabel": "pax",
+      "servingNote": "1 kotak = 1 porsi kenyang (460 gram)",
+      "moq": 25,
+      "leadTimeDays": 2,
+      "leadTimeLabel": "H-2",
+      "isBestSeller": true,
+      "badge": "Paket Hemat",
+      "dietLabels": ["Halal"],
+      "allergens": ["kacang", "telur"],
+      "contents": [
+        "Nasi putih / nasi uduk santan gurih",
+        "Ayam goreng lengkuas kremes",
+        "Sambal goreng kentang ati / buncis",
+        "Telur pindang kecap",
+        "Mie goreng Jawa & acar timun",
+        "Sambal terasi pisah & kerupuk"
+      ],
+      "images": [
+        "/images/nasi-kotak-kenduri.svg",
+        "/images/packaging-detail.svg"
+      ],
+      "riceOptions": [
+        { "id": "nasi-putih", "label": "Nasi Putih Pulen", "extraPrice": 0 },
+        { "id": "nasi-uduk", "label": "Nasi Uduk Gurih", "extraPrice": 2000 }
+      ],
+      "proteinOptions": [
+        { "id": "ayam-lengkuas", "label": "Ayam Goreng Lengkuas", "extraPrice": 0 },
+        { "id": "ayam-oporkuning", "label": "Ayam Opor Kuning", "extraPrice": 2000 },
+        { "id": "rendang-sapi", "label": "Rendang Sapi Empuk", "extraPrice": 12000 }
+      ],
+      "spiceOptions": [
+        { "id": "tidak-pedas", "label": "Tidak Pedas (Sambal Pisah)" },
+        { "id": "sedang", "label": "Pedas Sedang" },
+        { "id": "pedas", "label": "Pedas Mantap" }
+      ],
+      "packagingOptions": [
+        { "id": "kraft-cokelat", "label": "Box Kraft Cokelat 20x20cm", "extraPrice": 0 },
+        { "id": "besek-bambu", "label": "Besek Bambu Anyam + Pita", "extraPrice": 9000 }
+      ],
+      "eventTags": ["Syukuran", "Pengajian", "Kantor"]
+    },
+    {
+      "id": "pkg-nasi-kotak-vegetarian",
+      "slug": "nasi-kotak-hijau-vegetarian",
+      "name": "Nasi Kotak Hijau Vegetarian",
+      "categoryId": "nasi-kotak",
+      "tagline": "100% nabati, tinggi serat & tetap kaya rempah",
+      "description": "Pilihan spesial bagi tamu vegetarian atau acara wellness kantor. Menghadirkan sate jamur tiram bumbu kacang panggang (bisa tanpa kacang) dan rendang nangka muda rempah.",
+      "pricePerPax": 36000,
+      "unitLabel": "pax",
+      "servingNote": "1 kotak = 1 porsi dewasa (410 gram)",
+      "moq": 20,
+      "leadTimeDays": 2,
+      "leadTimeLabel": "H-2",
+      "isBestSeller": false,
+      "badge": "Vegetarian",
+      "dietLabels": ["Halal", "Vegetarian", "Tidak Pedas"],
+      "allergens": ["kacang"],
+      "contents": [
+        "Nasi merah organik / nasi putih pandan",
+        "Rendang nangka muda & tempe bacem",
+        "Sate jamur tiram panggang (opsional tanpa kacang)",
+        "Capcay sayuran segar tumis bawang putih",
+        "Perkedel jagung renyah",
+        "Buah potong segar & sambal hijau pisah"
+      ],
+      "images": [
+        "/images/nasi-kotak-liwet.svg",
+        "/images/packaging-detail.svg"
+      ],
+      "riceOptions": [
+        { "id": "nasi-merah", "label": "Nasi Merah Pulen", "extraPrice": 2000 },
+        { "id": "nasi-putih", "label": "Nasi Putih Pandan", "extraPrice": 0 }
+      ],
+      "proteinOptions": [
+        { "id": "jamur-nangka", "label": "Sate Jamur + Rendang Nangka", "extraPrice": 0 },
+        { "id": "tahu-tempe-woku", "label": "Tahu Tempe Woku (Bebas Kacang)", "extraPrice": 0 }
+      ],
+      "spiceOptions": [
+        { "id": "tidak-pedas", "label": "Tidak Pedas" },
+        { "id": "sedang", "label": "Pedas Sedang" }
+      ],
+      "packagingOptions": [
+        { "id": "kraft-eco", "label": "Box Kraft Eco Biodegradable", "extraPrice": 0 },
+        { "id": "besek-mini", "label": "Besek Bambu Anyam", "extraPrice": 9000 }
+      ],
+      "eventTags": ["Wellness", "Seminar", "Kantor"]
+    },
+    {
+      "id": "pkg-tumpeng-mini-kuning",
+      "slug": "tumpeng-mini-kuning-seremoni",
+      "name": "Tumpeng Mini Kuning Seremoni",
+      "categoryId": "tumpeng-mini",
+      "tagline": "Estetik untuk syukuran, ulang tahun & hampers kantor",
+      "description": "Setiap tamu mendapatkan satu tumpeng kerucut kuning pribadi yang dihias daun pisang segar, ditutup mika dome bening tinggi, dan lengkap dengan sendok serta kartu ucapan custom.",
+      "pricePerPax": 46000,
+      "originalPricePerPax": 52000,
+      "unitLabel": "pax",
+      "servingNote": "Diameter wadah 18 cm (1 porsi penuh)",
+      "moq": 15,
+      "leadTimeDays": 3,
+      "leadTimeLabel": "H-3",
+      "isBestSeller": true,
+      "badge": "Best Seller",
+      "dietLabels": ["Halal", "Tidak Pedas"],
+      "allergens": ["telur", "kacang"],
+      "contents": [
+        "Kerucut nasi kuning kunyit & santan",
+        "Ayam goreng kremes serundeng",
+        "Telur dadar rawis tipis",
+        "Kering tempe kacang manis gurih",
+        "Sambal goreng kentang & perkedel",
+        "Urap sayur & kartu ucapan gratis"
+      ],
+      "images": [
+        "/images/tumpeng-mini-kuning.svg",
+        "/images/packaging-detail.svg"
+      ],
+      "riceOptions": [
+        { "id": "nasi-kuning", "label": "Nasi Kuning Kunyit Asli", "extraPrice": 0 },
+        { "id": "nasi-uduk-pandan", "label": "Nasi Uduk Pandan Wangi", "extraPrice": 2000 }
+      ],
+      "proteinOptions": [
+        { "id": "ayam-kremes", "label": "Ayam Goreng Kremes", "extraPrice": 0 },
+        { "id": "ayam-suwir-bali", "label": "Ayam Suwir Bumbu Bali", "extraPrice": 2000 },
+        { "id": "empal-gepuk", "label": "Empal Gepuk Manis", "extraPrice": 10000 }
+      ],
+      "spiceOptions": [
+        { "id": "tidak-pedas", "label": "Tidak Pedas (Sambal Pisah)" },
+        { "id": "sedang", "label": "Pedas Sedang" }
+      ],
+      "packagingOptions": [
+        { "id": "mika-dome", "label": "Mika Dome Bening + Pita Satin", "extraPrice": 0 },
+        { "id": "mika-sleeve", "label": "Mika Dome + Hard Sleeve Logo", "extraPrice": 4500 }
+      ],
+      "eventTags": ["Syukuran", "Ulang Tahun", "Hampers"]
+    },
+    {
+      "id": "pkg-tumpeng-mini-pandan",
+      "slug": "tumpeng-mini-pandan-wangi",
+      "name": "Tumpeng Mini Pandan Wangi",
+      "categoryId": "tumpeng-mini",
+      "tagline": "Aroma daun pandan & suji alami yang segar",
+      "description": "Alternatif cantik warna hijau pastel alami dari sari pandan-suji segar tanpa pewarna sintetis. Disukai untuk arisan, bridal shower, dan grand opening butik atau klinik.",
+      "pricePerPax": 49000,
+      "unitLabel": "pax",
+      "servingNote": "Diameter wadah 18 cm (1 porsi penuh)",
+      "moq": 15,
+      "leadTimeDays": 3,
+      "leadTimeLabel": "H-3",
+      "isBestSeller": false,
+      "badge": "Favorit Arisan",
+      "dietLabels": ["Halal", "Tidak Pedas"],
+      "allergens": ["telur", "seafood"],
+      "contents": [
+        "Kerucut nasi pandan suji alami",
+        "Cumi asin cabe ijo / ayam woku",
+        "Telur puyuh balado manis",
+        "Tumis buncis teri medan",
+        "Perkedel jagung & timun segar",
+        "Mika dome pita emas + kartu ucapan"
+      ],
+      "images": [
+        "/images/tumpeng-mini-pandan.svg",
+        "/images/packaging-detail.svg"
+      ],
+      "riceOptions": [
+        { "id": "nasi-pandan", "label": "Nasi Pandan Suji Alami", "extraPrice": 0 },
+        { "id": "nasi-kuning", "label": "Nasi Kuning Kunyit", "extraPrice": 0 }
+      ],
+      "proteinOptions": [
+        { "id": "ayam-woku", "label": "Ayam Suwir Woku Kemangi", "extraPrice": 0 },
+        { "id": "cumi-ijo", "label": "Cumi Asin Cabe Ijo", "extraPrice": 5000 }
+      ],
+      "spiceOptions": [
+        { "id": "tidak-pedas", "label": "Tidak Pedas" },
+        { "id": "sedang", "label": "Pedas Sedang" }
+      ],
+      "packagingOptions": [
+        { "id": "mika-dome", "label": "Mika Dome Bening + Pita", "extraPrice": 0 },
+        { "id": "mika-premium", "label": "Mika Dome + Tas Kain Tile", "extraPrice": 7000 }
+      ],
+      "eventTags": ["Arisan", "Grand Opening", "Keluarga"]
+    },
+    {
+      "id": "pkg-tumpeng-besar-20",
+      "slug": "tumpeng-besar-sari-20-porsi",
+      "name": "Tumpeng Besar Sari (20 Porsi)",
+      "categoryId": "tumpeng-besar",
+      "tagline": "Tampah hias klasik untuk potong tumpeng kantor",
+      "description": "Satu tampah bambu hias daun pisang dengan garnis wortel-cabai buatan tangan. Ideal sebagai centerpiece seremoni pembukaan cabang, HUT divisi, atau syukuran rumah baru.",
+      "pricePerPax": 890000,
+      "originalPricePerPax": 980000,
+      "unitLabel": "tampah (20 porsi)",
+      "servingNote": "Diameter tampah 55 cm, cukup untuk 20 tamu",
+      "moq": 1,
+      "leadTimeDays": 3,
+      "leadTimeLabel": "H-3",
+      "isBestSeller": true,
+      "badge": "Best Seller Event",
+      "dietLabels": ["Halal", "Tidak Pedas"],
+      "allergens": ["telur", "kacang", "seafood"],
+      "contents": [
+        "Nasi kuning kunyit pulen untuk 20 porsi",
+        "Ayam goreng lengkuas & opor ayam suwir",
+        "Sambal goreng kentang ati & telur balado",
+        "Perkedel kentang & kering tempe kacang",
+        "Urap sayur & abon sapi tabur",
+        "Hiasan daun pisang + pisau potong pita & piring kertas"
+      ],
+      "images": [
+        "/images/tumpeng-besar-sari.svg",
+        "/images/packaging-detail.svg"
+      ],
+      "riceOptions": [
+        { "id": "nasi-kuning", "label": "Nasi Kuning Klasik", "extraPrice": 0 },
+        { "id": "nasi-pandan", "label": "Nasi Pandan Suji", "extraPrice": 50000 },
+        { "id": "nasi-ungu", "label": "Nasi Ubi Ungu Natural", "extraPrice": 65000 }
+      ],
+      "proteinOptions": [
+        { "id": "komplit-ayam", "label": "Paket Ayam Lengkuas + Telur", "extraPrice": 0 },
+        { "id": "komplit-empal", "label": "Upgrade Empal Gepuk (20 potong)", "extraPrice": 180000 }
+      ],
+      "spiceOptions": [
+        { "id": "tidak-pedas", "label": "Sambal Terpisah (Aman Semua Tamu)" },
+        { "id": "sedang", "label": "Pedas Sedang" }
+      ],
+      "packagingOptions": [
+        { "id": "tampah-bambu", "label": "Tampah Bambu + Plastik Dome", "extraPrice": 0 },
+        { "id": "tampah-dekor", "label": "Tampah + Pita & Topper Custom", "extraPrice": 45000 }
+      ],
+      "eventTags": ["Peresmian", "Ulang Tahun", "Kantor"]
+    },
+    {
+      "id": "pkg-tumpeng-royal-35",
+      "slug": "tumpeng-royal-event-35-porsi",
+      "name": "Tumpeng Royal Event (35 Porsi)",
+      "categoryId": "tumpeng-besar",
+      "tagline": "Tampah bertingkat mewah dengan 9 lauk tradisi",
+      "description": "Dirancang untuk acara puncak perusahaan, perayaan ulang tahun besar, atau lamaran keluarga. Dilengkapi stand meja tumpeng pinjam pakai area Jakarta Selatan & sekitarnya serta tim penata ringan.",
+      "pricePerPax": 1490000,
+      "unitLabel": "tampah (35 porsi)",
+      "servingNote": "Diameter tampah 70 cm, cukup untuk 35 tamu",
+      "moq": 1,
+      "leadTimeDays": 3,
+      "leadTimeLabel": "H-3",
+      "isBestSeller": false,
+      "badge": "Royal Event",
+      "dietLabels": ["Halal"],
+      "allergens": ["telur", "kacang", "seafood"],
+      "contents": [
+        "Nasi kuning & uduk dua warna untuk 35 porsi",
+        "Ingkung / ayam bakar madu rempah utuh & suwir",
+        "Empal gepuk manis & telur pindang",
+        "Udang balado pete / non-pete",
+        "Sambal goreng kentang, perkedel & mie Jawa",
+        "Urap sayur, kering tempe kacang, garnis bunga & topper"
+      ],
+      "images": [
+        "/images/tumpeng-event-royal.svg",
+        "/images/packaging-detail.svg"
+      ],
+      "riceOptions": [
+        { "id": "duowarna", "label": "Nasi Kuning & Uduk Dua Warna", "extraPrice": 0 },
+        { "id": "full-kuning", "label": "Nasi Kuning Kunyit Penuh", "extraPrice": 0 }
+      ],
+      "proteinOptions": [
+        { "id": "royal-standar", "label": "9 Lauk Lengkap (Ayam + Empal + Udang)", "extraPrice": 0 },
+        { "id": "royal-nonseafood", "label": "Bebas Seafood (Ganti Rendang Sapi)", "extraPrice": 120000 }
+      ],
+      "spiceOptions": [
+        { "id": "tidak-pedas", "label": "Sambal Terpisah" },
+        { "id": "sedang", "label": "Pedas Sedang" }
+      ],
+      "packagingOptions": [
+        { "id": "tampah-royal", "label": "Tampah Bambu Royal + Wrap Higienis", "extraPrice": 0 },
+        { "id": "tampah-banner", "label": "Tampah + Pita & Topper Nama Acara", "extraPrice": 60000 }
+      ],
+      "eventTags": ["Peresmian", "Lamaran", "Gala Event"]
+    },
+    {
+      "id": "pkg-snack-box-rapat",
+      "slug": "snack-box-rapat-pagi",
+      "name": "Snack Box Rapat Pagi",
+      "categoryId": "snack-box",
+      "tagline": "3 kue favorit segar + air mineral 220ml",
+      "description": "Cocok untuk pendamping sesi coffee break seminar, briefing pagi, atau rapat bulanan. Semua kue dipanggang dan dikukus subuh hari agar tetap lembut saat tiba di lokasi.",
+      "pricePerPax": 19000,
+      "originalPricePerPax": 22000,
+      "unitLabel": "pax",
+      "servingNote": "Isi 3 snack (2 gurih + 1 manis) + air mineral",
+      "moq": 25,
+      "leadTimeDays": 2,
+      "leadTimeLabel": "H-2",
+      "isBestSeller": true,
+      "badge": "Hemat 14%",
+      "dietLabels": ["Halal", "Tidak Pedas", "Ramah Anak"],
+      "allergens": ["telur", "susu", "gluten"],
+      "contents": [
+        "Risol mayo smoked beef (gurih)",
+        "Lemper ayam serundeng (gurih)",
+        "Lapis legit pandan / sus vla vanila (manis)",
+        "Air mineral gelas 220 ml & tisu higienis"
+      ],
+      "images": [
+        "/images/snack-box-rapat.svg",
+        "/images/packaging-detail.svg"
+      ],
+      "riceOptions": [
+        { "id": "snack-mix-a", "label": "Mix A: Risol + Lemper + Sus Vla", "extraPrice": 0 },
+        { "id": "snack-mix-b", "label": "Mix B: Pastel + Arem-arem + Brownies", "extraPrice": 1500 }
+      ],
+      "proteinOptions": [
+        { "id": "air-gelas", "label": "Air Mineral 220ml", "extraPrice": 0 },
+        { "id": "air-botol", "label": "Upgrade Air Mineral Botol 330ml", "extraPrice": 3000 }
+      ],
+      "spiceOptions": [
+        { "id": "tidak-pedas", "label": "Tidak Pedas (Cabai Rawit Pisah)" }
+      ],
+      "packagingOptions": [
+        { "id": "box-kraft-snack", "label": "Dus Kraft Jendela Rapi", "extraPrice": 0 },
+        { "id": "box-putih-logo", "label": "Dus Putih + Stiker Nama Acara", "extraPrice": 1500 }
+      ],
+      "eventTags": ["Coffee Break", "Seminar", "Pengajian"]
+    },
+    {
+      "id": "pkg-snack-box-arisan",
+      "slug": "snack-box-arisan-premium",
+      "name": "Snack Box Arisan Premium",
+      "categoryId": "snack-box",
+      "tagline": "4 kue artisan manis & gurih + jus kotak",
+      "description": "Pilihan lebih lengkap untuk pengajian akbar, arisan keluarga, atau jamuan tamu VIP. Tampilan dus cokelat hangat ber-emblem yang rapi ditata di meja registrasi.",
+      "pricePerPax": 28000,
+      "unitLabel": "pax",
+      "servingNote": "Isi 4 snack premium + minuman",
+      "moq": 25,
+      "leadTimeDays": 2,
+      "leadTimeLabel": "H-2",
+      "isBestSeller": false,
+      "badge": "Favorit Tamu VIP",
+      "dietLabels": ["Halal", "Vegetarian", "Tidak Pedas"],
+      "allergens": ["telur", "susu", "gluten", "kacang"],
+      "contents": [
+        "Pastel sayur telur puyuh",
+        "Croissant mini keju mentega",
+        "Kue lumpur kentang kismis",
+        "Klepon gula merah kelapa muda",
+        "Teh kotak / air botol 330 ml"
+      ],
+      "images": [
+        "/images/snack-box-arisan.svg",
+        "/images/packaging-detail.svg"
+      ],
+      "riceOptions": [
+        { "id": "arisan-klasik", "label": "Klasik: Pastel + Croissant + Lumpur + Klepon", "extraPrice": 0 },
+        { "id": "arisan-nobean", "label": "Bebas Kacang: Pastel + Kroket + Soes + Lapis", "extraPrice": 1000 }
+      ],
+      "proteinOptions": [
+        { "id": "minum-teh", "label": "Teh Kotak Melati 200ml", "extraPrice": 0 },
+        { "id": "minum-jus", "label": "Jus Jambu / Jeruk 250ml", "extraPrice": 2500 }
+      ],
+      "spiceOptions": [
+        { "id": "tidak-pedas", "label": "Tidak Pedas" }
+      ],
+      "packagingOptions": [
+        { "id": "box-premium", "label": "Dus Window Kraft Tebal", "extraPrice": 0 },
+        { "id": "box-pita", "label": "Dus + Pita Satin & Kartu Ucapan", "extraPrice": 2500 }
+      ],
+      "eventTags": ["Arisan", "Pengajian", "VIP Meeting"]
+    }
+  ],
+  "deliverySlots": [
+    {
+      "id": "pagi",
+      "label": "Sesi Pagi",
+      "timeWindow": "07.00 – 09.00 WIB",
+      "suitableFor": "Briefing kantor, snack box seminar, syukuran pagi",
+      "note": "Disarankan untuk acara mulai pukul 08.30 – 10.00 WIB."
+    },
+    {
+      "id": "siang",
+      "label": "Sesi Siang",
+      "timeWindow": "10.30 – 12.30 WIB",
+      "suitableFor": "Makan siang kantor, potong tumpeng, workshop",
+      "note": "Sesi terfavorit — pastikan booking minimal H-2 / H-3."
+    },
+    {
+      "id": "sore",
+      "label": "Sesi Sore",
+      "timeWindow": "15.00 – 17.30 WIB",
+      "suitableFor": "Arisan sore, pengajian, acara ulang tahun keluarga",
+      "note": "Pesanan tiba hangat 30–60 menit sebelum acara dimulai."
+    }
+  ],
+  "coverageAreas": [
+    {
+      "zone": "Zona 1 — Jakarta Selatan",
+      "areas": "Kemang, Mampang, Kuningan, Senayan, SCBD, Blok M, Kebayoran, Cilandak, Pondok Indah",
+      "shippingFee": "Gratis ongkir min. 40 pax (atau Rp25.000 flat)"
+    },
+    {
+      "zone": "Zona 2 — Jakpus, Jakbar & Jaktim",
+      "areas": "Thamrin, Sudirman, Menteng, Slipi, Tomang, Kebon Jeruk, Tebet, Cawang, Rawamangun",
+      "shippingFee": "Rp35.000 – Rp60.000 (armada mobil AC berinsulasi)"
+    },
+    {
+      "zone": "Zona 3 — Depok, Tangerang & Bekasi",
+      "areas": "Cinere, Margonda, Bintaro, BSD, Serpong, Pondok Gede, Bekasi Barat",
+      "shippingFee": "Rp65.000 – Rp110.000 (disesuaikan jarak & jumlah tampah)"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Apakah bisa pesan langsung tanpa checkout di website?",
+      "answer": "Ya. Website ini adalah katalog dan kalkulator estimasi. Seluruh pesanan, custom lauk, penyesuaian alergi, jadwal armada, dan pembayaran DP dilakukan langsung melalui WhatsApp admin agar tidak ada detail acara yang terlewat."
+    },
+    {
+      "question": "Berapa minimal pemesanan (MOQ) dan batas waktu pesan (lead time)?",
+      "answer": "Bento Box mulai 20 pax (H-2), Nasi Kotak & Snack Box mulai 25 pax (H-2), Tumpeng Mini mulai 15 pax (H-3), dan Tumpeng Besar/Event mulai 1 tampah (H-3). Untuk pesanan mendadak (>50 pax), silakan tanya ketersediaan kuota dapur lewat WhatsApp."
+    },
+    {
+      "question": "Bagaimana jika ada tamu dengan alergi kacang, seafood, atau vegetarian?",
+      "answer": "Cantumkan catatan alergi pada halaman detail paket atau kalkulator tamu. Kami akan memisahkan proses masak, menandai kotak khusus dengan stiker nama/label alergen, dan menawarkan pengganti lauk setara tanpa biaya tambahan untuk opsi standar."
+    },
+    {
+      "question": "Bagaimana ketentuan DP, pelunasan, dan reschedule jadwal?",
+      "answer": "Slot tanggal terkunci setelah DP 50% diterima via transfer bank resmi atas nama Dapur Tumpeng Sari. Pelunasan dilakukan H-1 sebelum kirim. Reschedule jadwal atau perubahan jumlah pax (maks. 20%) dapat diajukan gratis paling lambat H-2 sebelum jam 15.00 WIB."
+    },
+    {
+      "question": "Apakah menyediakan faktur / invoice resmi untuk perusahaan dan kantor?",
+      "answer": "Tersedia. Admin kami akan menerbitkan quotation PDF dan kwitansi/invoice bermeterai untuk kebutuhan reimbursement HR, procurement, atau laporan kegiatan sekolah/kampus."
+    },
+    {
+      "question": "Bagaimana makanan dijaga tetap hangat dan aman di jalan?",
+      "answer": "Semua pesanan diangkut dengan mobil box berinsulasi panas-dingin (bukan ojek motor untuk tumpeng/qty >30 pax). Sambal, kerupuk, dan saus dikemas terpisah agar tekstur makanan tetap renyah dan higienis."
+    }
+  ]
+}

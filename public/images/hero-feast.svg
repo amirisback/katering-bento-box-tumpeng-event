@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Sajian Tumpeng Event dan Bento Box Dapur Tumpeng Sari">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff4df"/>
+      <stop offset="55%" stop-color="#fde8c2"/>
+      <stop offset="100%" stop-color="#f6cf92"/>
+    </linearGradient>
+    <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2f6f3e"/>
+      <stop offset="100%" stop-color="#1d4b29"/>
+    </linearGradient>
+    <linearGradient id="riceGold" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#fcd34d"/>
+      <stop offset="55%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#b45309"/>
+    </linearGradient>
+    <linearGradient id="tray" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#b87c42"/>
+      <stop offset="100%" stop-color="#7c4a1d"/>
+    </linearGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#5b3413" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <rect width="800" height="600" rx="36" fill="url(#bg)"/>
+  <circle cx="110" cy="100" r="130" fill="#fbbf24" opacity="0.22"/>
+  <circle cx="710" cy="500" r="150" fill="#b45309" opacity="0.14"/>
+  <!-- Wooden tabletop line -->
+  <path d="M0 435 Q400 405 800 435 L800 600 L0 600 Z" fill="#eed6b8" opacity="0.7"/>
+  <!-- Main Tumpeng Tampah -->
+  <g filter="url(#shadow)" transform="translate(275,295)">
+    <ellipse cx="0" cy="70" rx="225" ry="96" fill="url(#tray)"/>
+    <ellipse cx="0" cy="58" rx="208" ry="86" fill="#d39b5d"/>
+    <ellipse cx="0" cy="58" rx="194" ry="77" fill="url(#leaf)"/>
+    <!-- Banana leaf pleats -->
+    <g fill="#3f8f4f" opacity="0.85">
+      <path d="M-190 50 L-168 30 L-156 56 Z"/>
+      <path d="M-155 20 L-130 4 L-120 30 Z"/>
+      <path d="M190 50 L168 30 L156 56 Z"/>
+      <path d="M155 20 L130 4 L120 30 Z"/>
+      <path d="M-85 128 L-60 112 L-45 135 Z"/>
+      <path d="M85 128 L60 112 L45 135 Z"/>
+    </g>
+    <!-- Side dishes around tumpeng -->
+    <!-- Ayam goreng kremes -->
+    <ellipse cx="-112" cy="52" rx="46" ry="26" fill="#9a3412"/>
+    <ellipse cx="-116" cy="46" rx="38" ry="19" fill="#c2410c"/>
+    <circle cx="-126" cy="42" r="4" fill="#fde68a" opacity="0.7"/>
+    <circle cx="-102" cy="48" r="3" fill="#fde68a" opacity="0.65"/>
+    <!-- Telur balado -->
+    <ellipse cx="110" cy="45" rx="30" ry="20" fill="#dc2626"/>
+    <ellipse cx="110" cy="42" rx="22" ry="14" fill="#fef3c7"/>
+    <circle cx="110" cy="42" r="8" fill="#f59e0b"/>
+    <ellipse cx="76" cy="78" rx="26" ry="17" fill="#dc2626"/>
+    <ellipse cx="76" cy="75" rx="19" ry="12" fill="#fef3c7"/>
+    <circle cx="76" cy="75" r="7" fill="#f59e0b"/>
+    <!-- Perkedel & tempe -->
+    <ellipse cx="-62" cy="96" rx="34" ry="18" fill="#a16207"/>
+    <ellipse cx="-62" cy="93" rx="28" ry="13" fill="#ca8a04"/>
+    <ellipse cx="8" cy="106" rx="38" ry="16" fill="#4d7c0f"/>
+    <circle cx="-8" cy="104" r="6" fill="#84cc16"/>
+    <circle cx="8" cy="108" r="6" fill="#a3e635"/>
+    <circle cx="24" cy="103" r="6" fill="#65a30d"/>
+    <!-- Golden Tumpeng Cone -->
+    <path d="M-86 58 Q0 82 86 58 L8 -175 Q0 -190 -8 -175 Z" fill="url(#riceGold)"/>
+    <path d="M-4 58 L-4 -176 Q4 -178 12 -162 L86 58 Q38 72 -4 58 Z" fill="#d97706" opacity="0.35"/>
+    <!-- Garnish cap -->
+    <path d="M-16 -160 L0 -188 L16 -160 Q0 -150 -16 -160 Z" fill="#2f6f3e"/>
+    <circle cx="0" cy="-185" r="5" fill="#dc2626"/>
+    <!-- Rice texture dots -->
+    <g fill="#fef3c7" opacity="0.65">
+      <circle cx="-22" cy="-70" r="3"/><circle cx="14" cy="-95" r="2.5"/><circle cx="-8" cy="-40" r="3"/>
+      <circle cx="28" cy="-30" r="3"/><circle cx="-38" cy="10" r="3.5"/><circle cx="18" cy="24" r="3"/>
+      <circle cx="-12" cy="36" r="3"/><circle cx="48" cy="18" r="2.5"/><circle cx="-46" cy="-15" r="2.5"/>
+    </g>
+    <!-- Red chili garnish -->
+    <path d="M-98 18 Q-118 -8 -108 -22 Q-92 -2 -92 18 Z" fill="#dc2626"/>
+    <path d="M98 12 Q118 -14 106 -28 Q90 -6 92 12 Z" fill="#b91c1c"/>
+  </g>
+  <!-- Bento Box in Foreground Right -->
+  <g filter="url(#shadow)" transform="translate(555,405) rotate(-5)">
+    <rect x="-125" y="-92" width="250" height="176" rx="18" fill="#5c3a21"/>
+    <rect x="-116" y="-83" width="232" height="158" rx="13" fill="#291b12"/>
+    <!-- Compartment 1: Rice -->
+    <rect x="-106" y="-73" width="110" height="138" rx="10" fill="#fef3c7"/>
+    <circle cx="-51" cy="-6" r="36" fill="#fbbf24"/>
+    <circle cx="-51" cy="-6" r="10" fill="#7c2d12"/>
+    <circle cx="-63" cy="-22" r="2.5" fill="#fffbeb"/>
+    <circle cx="-38" cy="8" r="2.5" fill="#fffbeb"/>
+    <!-- Compartment 2: Chicken Teriyaki -->
+    <rect x="14" y="-73" width="92" height="65" rx="9" fill="#9a3412"/>
+    <rect x="24" y="-61" width="72" height="14" rx="7" fill="#c2410c"/>
+    <rect x="24" y="-42" width="72" height="14" rx="7" fill="#ea580c"/>
+    <circle cx="42" cy="-54" r="2" fill="#fde68a"/><circle cx="64" cy="-35" r="2" fill="#fde68a"/>
+    <circle cx="76" cy="-54" r="2" fill="#fde68a"/>
+    <!-- Compartment 3: Salad & Egg -->
+    <rect x="14" y="2" width="44" height="63" rx="9" fill="#3f6212"/>
+    <circle cx="36" cy="24" r="12" fill="#84cc16"/>
+    <circle cx="36" cy="46" r="10" fill="#f97316"/>
+    <rect x="64" y="2" width="42" height="63" rx="9" fill="#fef9c3"/>
+    <ellipse cx="85" cy="34" rx="14" ry="20" fill="#f59e0b"/>
+  </g>
+  <!-- Small label badge -->
+  <g transform="translate(56,48)">
+    <rect width="214" height="44" rx="22" fill="#ffffff" opacity="0.92"/>
+    <circle cx="24" cy="22" r="7" fill="#15803d"/>
+    <text x="42" y="27" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#2a1c12">Halal &amp; Masak Segar</text>
+  </g>
+</svg>

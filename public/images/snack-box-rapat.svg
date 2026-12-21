@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480" role="img" aria-label="Snack Box Rapat Pagi">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fdf4e6"/>
+      <stop offset="100%" stop-color="#f0d3a5"/>
+    </linearGradient>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#4e2c11" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <rect width="640" height="480" rx="28" fill="url(#bg)"/>
+  <g filter="url(#sh)" transform="translate(320,252)">
+    <rect x="-210" y="-140" width="420" height="280" rx="22" fill="#b8844c"/>
+    <rect x="-194" y="-124" width="388" height="248" rx="14" fill="#fffaf0"/>
+    <!-- Risol mayo -->
+    <g transform="translate(-100,-42) rotate(-8)">
+      <rect x="-56" y="-26" width="112" height="52" rx="22" fill="#d97706"/>
+      <rect x="-46" y="-18" width="92" height="36" rx="16" fill="#f59e0b"/>
+      <path d="M-26 -4 L26 -4" stroke="#fef3c7" stroke-width="4" stroke-linecap="round" opacity="0.7"/>
+    </g>
+    <!-- Lemper daun pisang -->
+    <g transform="translate(88,-42) rotate(6)">
+      <rect x="-62" y="-26" width="124" height="52" rx="18" fill="#2f6f3e"/>
+      <rect x="-48" y="-18" width="96" height="36" rx="10" fill="#4d9a5b"/>
+      <line x1="-18" y1="-26" x2="-18" y2="26" stroke="#d97706" stroke-width="3"/>
+      <line x1="18" y1="-26" x2="18" y2="26" stroke="#d97706" stroke-width="3"/>
+    </g>
+    <!-- Sus vla -->
+    <g transform="translate(-96,58)">
+      <ellipse cx="0" cy="0" rx="52" ry="34" fill="#b45309"/>
+      <ellipse cx="0" cy="-6" rx="44" ry="24" fill="#f59e0b"/>
+      <ellipse cx="0" cy="-4" rx="26" ry="12" fill="#fef08a"/>
+    </g>
+    <!-- Water cup -->
+    <g transform="translate(88,58)">
+      <rect x="-44" y="-36" width="88" height="72" rx="18" fill="#e0f2fe" stroke="#38bdf8" stroke-width="4"/>
+      <ellipse cx="0" cy="-16" rx="28" ry="10" fill="#bae6fd"/>
+      <text x="0" y="14" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#0369a1">220 ml</text>
+    </g>
+  </g>
+  <rect x="34" y="30" width="192" height="36" rx="18" fill="#ffffff" opacity="0.92"/>
+  <text x="54" y="53" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#92400e">3 Kue + Air Mineral</text>
+</svg>

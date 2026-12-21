@@ -1,16 +1,30 @@
 import type { MetadataRoute } from "next";
 import { seoConfig } from "@/lib/seo";
+import { getAllPackageSlugs } from "@/lib/catering";
 
-// Add all your static routes here
 const staticRoutes = [
-  "", // Homepage
+  "",
+  "/menu",
+  "/kalkulator-tamu",
+  "/cara-order",
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  return staticRoutes.map((route) => ({
+  const staticEntries: MetadataRoute.Sitemap = staticRoutes.map((route) => ({
     url: `${seoConfig.siteUrl}${route}`,
     lastModified: new Date(),
-    changeFrequency: route === "" ? "daily" : "weekly",
-    priority: route === "" ? 1 : 0.8,
+    changeFrequency: route === "" || route === "/menu" ? "daily" : "weekly",
+    priority: route === "" ? 1 : route === "/menu" ? 0.9 : 0.8,
   }));
+
+  const packageEntries: MetadataRoute.Sitemap = getAllPackageSlugs().map(
+    (slug) => ({
+      url: `${seoConfig.siteUrl}/menu/${slug}`,
+      lastModified: new Date(),
+      changeFrequency: "weekly",
+      priority: 0.75,
+    })
+  );
+
+  return [...staticEntries, ...packageEntries];
 }

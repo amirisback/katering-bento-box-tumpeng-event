@@ -2,13 +2,14 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Amir App",
-    short_name: "AmirApp",
-    description: "Amir App Progressive Web App",
+    name: "Dapur Tumpeng Sari",
+    short_name: "TumpengSari",
+    description:
+      "Katalog digital katering bento box, nasi kotak, tumpeng mini, tumpeng event, dan snack box halal siap antar.",
     start_url: "/",
     display: "standalone",
-    background_color: "#ffffff",
-    theme_color: "#000000",
+    background_color: "#fffbf5",
+    theme_color: "#b45309",
     icons: [
       {
         src: "/icon-192x192.png",
